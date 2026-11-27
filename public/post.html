@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>帖子 · Thalzryn Board</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/common.js" defer></script>
+    <script src="/js/post.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-title" href="/">Thalzryn Board</a>
+        <a class="back-link" href="/">返回首页</a>
+    </header>
+
+    <main class="container">
+        <article id="post-detail" class="post-card">
+            <p class="muted">正在加载帖子……</p>
+        </article>
+
+        <section class="replies-section">
+            <div class="section-heading">
+                <h1>回复</h1>
+                <span id="reply-total" class="muted"></span>
+            </div>
+            <div id="reply-list" class="reply-list"></div>
+
+            <form id="reply-form" class="composer reply-composer">
+                <label class="sr-only" for="reply-content">写下回复</label>
+                <textarea id="reply-content" maxlength="3000" placeholder="写下你的回复……" required></textarea>
+                <div class="composer-footer">
+                    <span id="reply-message" class="message" role="status"></span>
+                    <button type="submit">回复</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">一个很小的地方。</footer>
+</body>
+</html>

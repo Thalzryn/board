@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Thalzryn Board</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/common.js" defer></script>
+    <script src="/js/index.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-title" href="/">Thalzryn Board</a>
+        <span class="site-note">匿名 · 简单 · 直接</span>
+    </header>
+
+    <main class="container">
+        <section class="composer">
+            <form id="post-form">
+                <label class="sr-only" for="post-content">写点什么</label>
+                <textarea id="post-content" maxlength="5000" placeholder="写点什么……" required></textarea>
+                <div class="composer-footer">
+                    <span id="identity" class="muted">匿名用户</span>
+                    <button type="submit">发布</button>
+                </div>
+            </form>
+            <p id="form-message" class="message" role="status"></p>
+        </section>
+
+        <section class="feed">
+            <div class="section-heading">
+                <h1>全部帖子</h1>
+                <span id="post-total" class="muted"></span>
+            </div>
+            <div id="post-list" class="post-list">
+                <p class="muted">正在加载……</p>
+            </div>
+            <nav class="pagination" aria-label="帖子分页">
+                <button id="prev-page" type="button" class="secondary" disabled>上一页</button>
+                <span id="page-indicator" class="muted">第 1 页</span>
+                <button id="next-page" type="button" class="secondary" disabled>下一页</button>
+            </nav>
+        </section>
+    </main>
+
+    <footer class="site-footer">一个很小的地方。</footer>
+</body>
+</html>
