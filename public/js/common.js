@@ -49,7 +49,7 @@ window.Board = (() => {
         link.append(content);
         article.append(link, makeMeta([
             `#${post.id}`,
-            `匿名 ${post.anonymousId}`,
+            `${post.anonymousId}`,
             formatDate(post.createdAt),
             `${post.replyCount} 条回复`,
         ]));
