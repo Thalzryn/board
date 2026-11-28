@@ -10,7 +10,7 @@ let totalPages = 1;
 async function loadIdentity() {
     try {
         const data = await Board.api("/api/identity");
-        document.querySelector("#identity").textContent = `匿名 ${data.anonymousId}`;
+        document.querySelector("#identity").textContent = `${data.anonymousId}`;
     } catch {
         document.querySelector("#identity").textContent = "匿名身份暂不可用";
     }
